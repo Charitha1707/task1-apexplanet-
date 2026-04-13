@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Book Store - Task 1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f9f9;
+        }
+
+        header {
+            background-color: #0a9396;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #005f73;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .book-section {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .book {
+            background-color: white;
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px gray;
+            text-align: center;
+        }
+
+        .book img {
+            width: 150px;
+            height: 200px;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        button {
+            background-color: #0a9396;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #005f73;
+        }
+
+        footer {
+            background-color: #0a9396;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+
+    <script>
+        function buyBook(bookName) {
+            alert("You have selected to buy: " + bookName + "\nThank you for visiting our Online Book Store!");
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <h1>Simple Online Book Store</h1>
+    <p>Task - 1 | Basics of Web Development</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Books</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Available Books</h2>
+
+    <div class="book-section">
+
+        <div class="book">
+            <img src="https://m.media-amazon.com/images/I/51NKhnjhpGL.jpg" alt="Harry Potter">
+            <h3>Harry Potter</h3>
+            <p class="price">₹499</p>
+            <button onclick="buyBook('Harry Potter')">Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://m.media-amazon.com/images/I/41as+WafrFL.jpg" alt="Rich Dad Poor Dad">
+            <h3>Rich Dad Poor Dad</h3>
+            <p class="price">₹350</p>
+            <button onclick="buyBook('Rich Dad Poor Dad')">Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://m.media-amazon.com/images/I/71g2ednj0JL.jpg" alt="Wings of Fire">
+            <h3>Wings of Fire</h3>
+            <p class="price">₹299</p>
+            <button onclick="buyBook('Wings of Fire')">Buy Now</button>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Simple Online Book Store | Developed for Internship Task</p>
+</footer>
+
+</body>
+</html>
